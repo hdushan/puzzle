@@ -1,0 +1,5 @@
+{
+  "name": "Cryptarithm Solver",
+  "description": "A powerful tool to solve alphametic puzzles where letters represent unique digits in mathematical equations.",
+  "requestFramePermissions": []
+}
